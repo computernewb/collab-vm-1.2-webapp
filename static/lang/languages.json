@@ -87,6 +87,10 @@
 		"cs-cz": {
 			"languageName": "Čeština",
 			"flag": "🇨🇿"
+		},
+		"ar-sa": {
+			"languageName": "العربية",
+			"flag": "🇸🇦"
 		}
 	},
 	"defaultLanguage": "en-us"
